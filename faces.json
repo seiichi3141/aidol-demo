@@ -1,0 +1,13 @@
+{
+ "normal": {"name": "いつもの", "keys": {}},
+ "smile": {"name": "ほほえみ", "brow": "smile", "shut": "LR", "keys": {"Blush": 1}, "mouths": {"rest": "Wide", "X": "Wide", "A": "ASmile", "I": "E2"}},
+ "laugh": {"name": "大きく笑う", "brow": "laugh", "keys": {"Blush": 0.9}, "mouths": {"rest": "Wide", "X": "Wide", "A": "ASmile", "I": "E2"}},
+ "wink": {"name": "ウィンク", "shut": "R", "keys": {"Blush": 0.6}, "mouths": {"rest": "Smirk", "X": "Smirk", "A": "ASmile", "I": "E2"}},
+ "surprise": {"name": "おどろき", "brow": "surprise", "keys": {"Blush": 0.5, "Surprise": 1}, "mouths": {"rest": "OSmall", "A": "ABig"}},
+ "sad": {"name": "かなしい", "brow": "sad", "keys": {"Blush": 0.6, "Sad": 1}, "mouths": {"rest": "Down", "X": "Down", "A": "ASad", "A2": "ASad", "E": "ASad", "E2": "OSmall", "I": "OSmall"}},
+ "troubled": {"name": "こまり笑い", "brow": "troubled", "keys": {"Blush": 1}, "mouths": {"rest": "X", "A": "ASmile", "I": "E2"}},
+ "angry": {"name": "むっとする", "brow": "angry", "keys": {"Blush": 1.2, "Angry": 1}, "mouths": {"rest": "Pout", "X": "Pout", "A": "ASad", "A2": "ASad", "E": "ASad", "E2": "OSmall", "I": "OSmall"}},
+ "shy": {"name": "てれる", "brow": "shy", "keys": {"Shy": 1}, "mouths": {"rest": "Wavy", "X": "Wavy", "A2": "OSmall"}},
+ "serious": {"name": "真剣", "brow": "serious", "keys": {"Blush": 0.5}, "mouths": {"rest": "Pout", "X": "Pout", "A": "ASad", "A2": "ASad", "E": "ASad", "E2": "OSmall", "I": "OSmall"}},
+ "sing": {"name": "歌う", "brow": "sing", "keys": {"Blush": 1, "Sing": 1}, "mouths": {"A": "ABig", "O2": "OSmall", "I": "E2"}}
+}
